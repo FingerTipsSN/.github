@@ -1,0 +1,19 @@
+title: '[RFC] '
+labels: ['idea', 'rfc']
+body:
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Descripcion de la propuesta
+    validations:
+      required: true
+  - type: textarea
+    id: motivacion
+    attributes:
+      label: Motivacion / Problema que resuelve
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas

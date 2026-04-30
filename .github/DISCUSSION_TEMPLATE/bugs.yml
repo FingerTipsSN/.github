@@ -1,0 +1,36 @@
+title: '[Bug] '
+labels: ['bug', 'necesita-confirmacion']
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version afectada
+    validations:
+      required: true
+  - type: textarea
+        id: reproduccion
+    attributes:
+      label: Pasos para reproducir
+      value: |
+        1. Ir a...
+        2. Hacer click en...
+        3. Ver el error
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamiento actual
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto adicional (logs, capturas)
+

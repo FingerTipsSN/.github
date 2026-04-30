@@ -1,0 +1,33 @@
+title: '[Soporte] '
+labels: ['soporte', 'necesita-triaje']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por tu pregunta. Completa todos los campos.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 'Ej: 2.1.0'
+    validations:
+      required: true
+  - type: dropdown
+    id: entorno
+    attributes:
+      label: Entorno
+      options: [Linux, macOS, Windows, Docker, Otro]
+    validations:
+      required: true
+  - type: textarea
+    id: pregunta
+    attributes:
+      label: Descripcion del problema
+      placeholder: Describe detalladamente tu pregunta...
+    validations:
+      required: true
+  - type: textarea
+    id: intentos
+    attributes:
+      label: Lo que ya intente
+      placeholder: 'Describe que has probado ya...'
