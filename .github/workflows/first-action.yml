@@ -6,5 +6,7 @@ jobs:
     steps:
       - name: Print greeting
         run: echo "Hello World!"
-      - name: Print goodbyr
-        run: echo "Done - Bye"
+      - name: Print goodbye
+        run: |
+          echo "First Output"
+          echo "Done - Bye"
